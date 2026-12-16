@@ -1,0 +1,14 @@
+
+{
+  "name": "@kumo-group/kumo-ui-asset",
+  "version": "0.1.0",
+  "description": "Kumo brand identity and shared UI image assets",
+  "license": "Apache-2.0",
+  "files": [
+    "brand",
+    "images"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
